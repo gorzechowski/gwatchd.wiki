@@ -42,4 +42,4 @@ This will change limits only for current session, so if You want to do it perman
 ```
 This service will be executed by launchd as root on startup.
 
-3. If You want to load limit immadietly, execute as root `launchctl load /Library/LaunchAgents/environment.plist`
+3. If You want to load limit immadietly, execute as root `launchctl load /Library/LaunchDaemons/environment.plist`
